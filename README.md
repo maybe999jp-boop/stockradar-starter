@@ -32,7 +32,16 @@ git clone <this-repo> ~/my-stockradar
 cd ~/my-stockradar
 ```
 
-### 2. KB 雛形を生成
+### 2. クローン先を指定して Claude Code を起動
+
+```bash
+claude --plugin-dir ~/my-stockradar
+```
+
+毎回フラグを付けたくない場合の恒久インストール方法は公式ドキュメント
+https://code.claude.com/docs/en/plugins を参照してください。
+
+### 3. KB 雛形を生成
 
 Claude Code で以下を実行:
 
@@ -42,11 +51,11 @@ Claude Code で以下を実行:
 
 `KB/` ディレクトリ配下にテンプレートファイルが生成されます。
 
-### 3. Gate 値を自分の値に変更
+### 4. Gate 値を自分の値に変更
 
 `KB/00_rules.md` を開き、`← 自分の値に変更` とコメントされている全行を編集してください。
 
-### 4. py_compile フックの有効化（任意）
+### 5. py_compile フックの有効化（任意）
 
 `.claude/settings.json` の `hooks` セクションにあるパスを確認し、
 プロジェクトルートから `.claude/hooks/py_compile_check.py` が参照できることを確認してください。
