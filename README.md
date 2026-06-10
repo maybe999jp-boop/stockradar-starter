@@ -5,7 +5,6 @@
 **本ツールは投資助言ではありません。**
 記載されている Gate 値・資金枠・スコア閾値はすべてサンプル値（例示）です。
 実際の売買判断は全て自己責任で行ってください。
-金融商品取引法上の投資顧問業・投資助言業には該当しません。
 
 ---
 
@@ -17,7 +16,7 @@
 | コマンド / スキル | 説明 |
 |-----------------|------|
 | `/kb-init` | KB（KnowledgeBase）雛形を現在のディレクトリに生成 |
-| `/rule-log` | ルール違反を `KB/rule_fire_log.md` に記録 |
+| `/rule-log` | Gate判定・スコアを `KB/rule_fire_log.md` に記録（発動ログ） |
 | `sanbou-protocol` | 投資判断前の認知バイアス自己診断（Claude が自動適用） |
 
 また、Python ファイル保存時に構文チェックを行う PostToolUse フック（`py_compile_check.py`）が含まれます。
@@ -73,8 +72,9 @@ KB/                    # /kb-init 実行後に生成される
   00_rules.md
   01_positions.md
   02_watchlist.md
+  03_journal.md
+  04_thesis.md
   rule_fire_log.md
-  rejected-log.md
 ```
 
 ---
